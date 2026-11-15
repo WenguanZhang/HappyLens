@@ -58,7 +58,7 @@ MERIT: {
 }
 
 P_FIX: 0.1
-TOP_PICK: False
+TOP_PICK: True
 
 HYBRID_MODE: 'auto'
 
